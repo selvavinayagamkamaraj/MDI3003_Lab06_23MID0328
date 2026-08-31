@@ -1,0 +1,6 @@
+Order,Differencing (d),AR Lags (p),MA Lags (q),Training AIC,Training BIC,Convergence Status,Selection Verdict,,
+ARIMA(1,1, 1),1,1,1,1254.21,1263.62,Converged,Champion Model (Minimum AIC/BIC)
+ARIMA(2,1, 1),1,2,1,1256.05,1268.59,Converged,Rejected (Higher parameter penalty)
+ARIMA(1,0, 1),0,1,1,1265.8,1278.36,Converged,Rejected (Higher AIC than differenced models)
+ARIMA(2,0, 0),0,2,0,1269.15,1281.71,Converged,Rejected (Suboptimal residual structure)
+ARIMA(1,0, 0),0,1,0,1278.4,1287.82,Converged,Rejected (Under-differenced in mean)

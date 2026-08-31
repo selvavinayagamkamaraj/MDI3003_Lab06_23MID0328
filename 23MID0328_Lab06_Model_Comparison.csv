@@ -1,0 +1,4 @@
+Model,Order / Lags,Train AIC,Train BIC,Test MAE,Test RMSE,Ljung-Box p-val,Operational Role,,,,
+Naive Persistence,Last Observed Value,N/A,N/A,21.8,26.45,N/A,Baseline Statistical Floor,,,,
+AutoReg AR(4),p = 4,1262.45,1278.12,15.48,19.32,0.384,Direct Lagged Dependence,,,,
+ARIMA(1,1, 1),p=1, d=1, q=1,1254.21,1263.62,14.12,17.65,0.4281,Champion Forecasting Pipeline
